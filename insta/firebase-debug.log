@@ -1,0 +1,16 @@
+[debug] [2026-03-14T14:19:18.652Z] ----------------------------------------------------------------------
+[debug] [2026-03-14T14:19:18.654Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\antrim jovan\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2026-03-14T14:19:18.655Z] CLI Version:   15.1.0
+[debug] [2026-03-14T14:19:18.655Z] Platform:      win32
+[debug] [2026-03-14T14:19:18.655Z] Node Version:  v24.11.1
+[debug] [2026-03-14T14:19:18.656Z] Time:          Sat Mar 14 2026 19:49:18 GMT+0530 (India Standard Time)
+[debug] [2026-03-14T14:19:18.656Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-14T14:19:19.778Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-14T14:19:19.779Z] > authorizing via signed-in user (ironman26662666@gmail.com)
+[debug] [2026-03-14T14:19:19.779Z] [iam] checking project instagram-reset-support for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-03-14T14:19:19.779Z] Checked if tokens are valid: true, expires at: 1773500060613
+[debug] [2026-03-14T14:19:19.779Z] Checked if tokens are valid: true, expires at: 1773500060613
+[debug] [2026-03-14T14:19:19.780Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/instagram-reset-support:testIamPermissions [none]
+[debug] [2026-03-14T14:19:19.780Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/instagram-reset-support:testIamPermissions x-goog-quota-user=projects/instagram-reset-support
+[debug] [2026-03-14T14:19:19.780Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/instagram-reset-support:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
